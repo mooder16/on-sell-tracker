@@ -1,8 +1,18 @@
 {
   "brand": "Costco 台灣",
-  "scraped_at": "2026-11-30 06:20:19",
+  "scraped_at": "2026-11-30 20:52:03",
   "total": 53,
   "products": [
+    {
+      "品牌": "Costco 台灣",
+      "來源": "Costco 每日精選優惠",
+      "分類": "其他",
+      "商品名稱": "su:m37º 活水潤澤酵能水凝霜 120毫升 + 50毫升",
+      "現價": "889",
+      "原價": "1159",
+      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/had/hac/386020577378334.jpg",
+      "商品連結": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Skin-Care/sum37-Water-full-Time-Leap-Water-Gel-Cream-120-ml-50-ml/p/681601"
+    },
     {
       "品牌": "Costco 台灣",
       "來源": "Costco 每日精選優惠",
@@ -11,7 +21,7 @@
       "現價": "875",
       "原價": "1099",
       "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h51/h76/308411625340958.jpg",
-      "商品連結": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Throw-Pillows-Cushions/Curble-Posture-Corrector-Chair-Wider-380-cm-X-315-cm-X-316-cm-Black/p/8517418"
+      "商品連結": "https://www.costco.com.tw/Bedding/p/8517418"
     },
     {
       "品牌": "Costco 台灣",
@@ -46,10 +56,30 @@
     {
       "品牌": "Costco 台灣",
       "來源": "Costco 每日精選優惠",
+      "分類": "家電",
+      "商品名稱": "Samsung 65吋 Mini LED 4K AI 量子智慧顯示器 UA65M70HAXXZW",
+      "現價": "19999",
+      "原價": "25899",
+      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h3c/ha2/509995007410206.jpg",
+      "商品連結": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/60-69-TVs/Samsung-65-inch-Mini-LED-4K-AI-Quantum-Smart-Monitor-UA65M70HAXXZW/p/161513"
+    },
+    {
+      "品牌": "Costco 台灣",
+      "來源": "Costco 每日精選優惠",
+      "分類": "家電",
+      "商品名稱": "LG 43吋 QNED AI 4K mini LED 智慧顯示器 70系列 43QNED70BTA",
+      "現價": "12999",
+      "原價": "16299",
+      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h40/h1b/501514886021150.jpg",
+      "商品連結": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/30-49-TVs/LG-43-inch-QNED-AI-4K-Mini-LED-Smart-TV-70-Series-43QNED70BTA/p/162235"
+    },
+    {
+      "品牌": "Costco 台灣",
+      "來源": "Costco 每日精選優惠",
       "分類": "居家",
       "商品名稱": "飛利浦 直立式3段蒸氣式掛燙機 STE1030",
-      "現價": "2119",
-      "原價": "2949",
+      "現價": "2949",
+      "原價": "",
       "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/hcc/h70/361110026387486.jpg",
       "商品連結": "https://www.costco.com.tw/Televisions-Appliances/Small-Appliances/Sewing-Garment-Care/Philips-Garment-Steamer-STE1030/p/152448"
     },
@@ -71,7 +101,7 @@
       "現價": "799",
       "原價": "999",
       "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/hff/hb2/116024905170974.jpg",
-      "商品連結": "https://www.costco.com.tw/p/199501"
+      "商品連結": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/MeridLife-Advanced-Formula-Collagen-For-Men-Cold-Brew-Coffee-Flavor-40-Pack/p/199501"
     },
     {
       "品牌": "Costco 台灣",
@@ -101,7 +131,7 @@
       "現價": "26859",
       "原價": "33999",
       "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h79/h2a/205293596016670.jpg",
-      "商品連結": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Dishwashers-Dish-Dryers/BOSCH-60-cm-Series-4-Freestanding-Dishwasher-SMS4ITW00X/p/143549"
+      "商品連結": "https://www.costco.com.tw/p/143549"
     },
     {
       "品牌": "Costco 台灣",
@@ -131,7 +161,7 @@
       "現價": "2019",
       "原價": "2529",
       "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h93/h28/174435369287710.jpg",
-      "商品連結": "https://www.costco.com.tw/Cooling-Heating-Air-Treatment/Heating-Cooling/p/141041"
+      "商品連結": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/Airmate-Convection-Heater-HC12108R/p/141041"
     },
     {
       "品牌": "Costco 台灣",
@@ -166,12 +196,12 @@
     {
       "品牌": "Costco 台灣",
       "來源": "Costco 每日精選優惠",
-      "分類": "其他",
-      "商品名稱": "日本黑芝麻甜柿 4公斤",
-      "現價": "2529",
-      "原價": "2779",
-      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/hd2/h94/281048045256734.jpg",
-      "商品連結": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Chilled-Fresh-Food/p/279003"
+      "分類": "家電",
+      "商品名稱": "Samsung 75吋 Neo QLED 4K AI 量子智慧顯示器 QA75QN70HAXXZW",
+      "現價": "41999",
+      "原價": "53999",
+      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h2e/hf4/524431971450910.jpg",
+      "商品連結": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/70-79-TVs/Samsung-75-inch-Neo-QLED-4K-AI-Smart-Monitor-QA75QN70HAXXZW/p/161505"
     },
     {
       "品牌": "Costco 台灣",
@@ -212,16 +242,6 @@
       "原價": "899",
       "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/ha6/h44/509161263759390.jpg",
       "商品連結": "https://www.costco.com.tw/Clothing-Accessories/Shoes/Mens-Shoes/Kirkland-Signature-Unisex-Shearling-Slipper/p/7771737"
-    },
-    {
-      "品牌": "Costco 台灣",
-      "來源": "Costco 每日精選優惠",
-      "分類": "居家",
-      "商品名稱": "新視紀 矯正鏡片(未滅菌) 200度 ADDIE",
-      "現價": "469",
-      "原價": "589",
-      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h34/h3f/378821659492382.jpg",
-      "商品連結": "https://www.costco.com.tw/Clothing-Accessories/Sunglasses-Eyeglasses/Reading-Glasses/Design-Optics-Corrective-Spectacle-Lens-Non-Sterile-200-ADDIE/p/146738"
     },
     {
       "品牌": "Costco 台灣",
@@ -351,7 +371,7 @@
       "現價": "469",
       "原價": "589",
       "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h24/hb2/378821998051358.jpg",
-      "商品連結": "https://www.costco.com.tw/Clothing-Accessories/p/146768"
+      "商品連結": "https://www.costco.com.tw/Clothing-Accessories/Sunglasses-Eyeglasses/Reading-Glasses/Design-Optics-Corrective-Spectacle-Lens-Non-Sterile-275-MCKAY-Anti-Blue-Light/p/146768"
     },
     {
       "品牌": "Costco 台灣",
@@ -372,16 +392,6 @@
       "原價": "589",
       "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h4f/h37/378821918687262.jpg",
       "商品連結": "https://www.costco.com.tw/Clothing-Accessories/Sunglasses-Eyeglasses/Reading-Glasses/Design-Optics-Corrective-Spectacle-Lens-Non-Sterile-250-DAX/p/146759"
-    },
-    {
-      "品牌": "Costco 台灣",
-      "來源": "Costco 每日精選優惠",
-      "分類": "居家",
-      "商品名稱": "新視紀 矯正鏡片(未滅菌) 150度 KYNE",
-      "現價": "469",
-      "原價": "589",
-      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h5e/h34/378821660475422.jpg",
-      "商品連結": "https://www.costco.com.tw/Clothing-Accessories/Sunglasses-Eyeglasses/Reading-Glasses/Design-Optics-Corrective-Spectacle-Lens-Non-Sterile-150-KYNE/p/146743"
     },
     {
       "品牌": "Costco 台灣",
@@ -416,6 +426,16 @@
     {
       "品牌": "Costco 台灣",
       "來源": "Costco 每日精選優惠",
+      "分類": "家電",
+      "商品名稱": "Samsung 85吋 Neo QLED 4K AI 量子智慧顯示器QA85QN70HAXXZW",
+      "現價": "72999",
+      "原價": "95999",
+      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/heb/hec/524431971516446.jpg",
+      "商品連結": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/80-Above-TVs/Samsung-85-inch-Neo-QLED-4K-AI-Smart-Monitor-QA85QN70HAXXZW/p/161504"
+    },
+    {
+      "品牌": "Costco 台灣",
+      "來源": "Costco 每日精選優惠",
       "分類": "服飾",
       "商品名稱": "Teddi Rose 女休閒長褲",
       "現價": "519",
@@ -442,36 +462,6 @@
       "原價": "26799",
       "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h67/h06/188821042069534.jpg",
       "商品連結": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Air-Conditioners/Daikin-20kW-FTHF-V-Series-Split-DC-Inverter-Air-Conditioner-with-Heater-Includes-Shipment-and-Basic-Installation/p/145220"
-    },
-    {
-      "品牌": "Costco 台灣",
-      "來源": "Costco 每日精選優惠",
-      "分類": "家電",
-      "商品名稱": "大金 3.1 - 4.2坪 3.0kW 經典V系列變頻冷暖一對一分離式冷氣 含運費及基本安裝",
-      "現價": "29899",
-      "原價": "32699",
-      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/hf7/h04/188820121976862.jpg",
-      "商品連結": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Air-Conditioners/Daikin-30kW-FTHF-V-Series-Split-DC-Inverter-Air-Conditioner-with-Heater-Includes-Shipment-and-Basic-Installation/p/135230"
-    },
-    {
-      "品牌": "Costco 台灣",
-      "來源": "Costco 每日精選優惠",
-      "分類": "其他",
-      "商品名稱": "Puma 兒童中筒襪 10入組",
-      "現價": "359",
-      "原價": "449",
-      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/hcf/hc5/438876255617054.jpg",
-      "商品連結": "https://www.costco.com.tw/Clothing-Accessories/Kids-Clothing/Kids-Socks-Underwear/Puma-Kids-Crew-Socks-10-Pack-Set/p/1848606"
-    },
-    {
-      "品牌": "Costco 台灣",
-      "來源": "Costco 降價商品",
-      "分類": "其他",
-      "商品名稱": "舒特膚長效潤膚霜 550公克",
-      "現價": "499",
-      "原價": "",
-      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h15/h51/171156051525662.jpg",
-      "商品連結": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Sun-Care/Cetaphil-Moisturising-Cream-550-g/p/137177"
     },
     {
       "品牌": "Costco 台灣",
@@ -517,11 +507,21 @@
       "品牌": "Costco 台灣",
       "來源": "Costco 降價商品",
       "分類": "其他",
+      "商品名稱": "舒特膚長效潤膚霜 550公克",
+      "現價": "499",
+      "原價": "",
+      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h15/h51/171156051525662.jpg",
+      "商品連結": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Sun-Care/Cetaphil-Moisturising-Cream-550-g/p/137177"
+    },
+    {
+      "品牌": "Costco 台灣",
+      "來源": "Costco 降價商品",
+      "分類": "其他",
       "商品名稱": "12呎 X 16呎 多功能雙色帆布兩入",
       "現價": "689",
       "原價": "",
       "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/hd3/h92/292858412302366.jpg",
-      "商品連結": "https://www.costco.com.tw/Furniture-Kitchen/Hardware-DIY/Hardware-Ladders/12-ft-X-16-ft-Reversible-Tarps-2-Pack/p/1600091"
+      "商品連結": "https://www.costco.com.tw/p/1600091"
     },
     {
       "品牌": "Costco 台灣",
