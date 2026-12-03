@@ -1,6 +1,6 @@
 {
   "brand": "Costco 台灣",
-  "scraped_at": "2026-12-02 13:36:20",
+  "scraped_at": "2026-12-03 17:52:51",
   "total": 53,
   "products": [
     {
@@ -16,6 +16,16 @@
     {
       "品牌": "Costco 台灣",
       "來源": "Costco 每日精選優惠",
+      "分類": "食品",
+      "商品名稱": "Jack Link's 煙燻原味牛肉乾 310公克",
+      "現價": "389",
+      "原價": "479",
+      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h0e/h75/34958969438238.jpg",
+      "商品連結": "https://www.costco.com.tw/Food-Dining/Snacks/Nuts-Jerky/Jack-Links-Original-Beef-Jerky-310-g/p/126791"
+    },
+    {
+      "品牌": "Costco 台灣",
+      "來源": "Costco 每日精選優惠",
       "分類": "其他",
       "商品名稱": "Charmnap 女性漏尿墊 150cc 120片",
       "現價": "499",
@@ -26,32 +36,12 @@
     {
       "品牌": "Costco 台灣",
       "來源": "Costco 每日精選優惠",
-      "分類": "其他",
-      "商品名稱": "su:m37º 活水潤澤酵能水凝霜 120毫升 + 50毫升",
-      "現價": "889",
-      "原價": "1159",
-      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/had/hac/386020577378334.jpg",
-      "商品連結": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Skin-Care/sum37-Water-full-Time-Leap-Water-Gel-Cream-120-ml-50-ml/p/681601"
-    },
-    {
-      "品牌": "Costco 台灣",
-      "來源": "Costco 每日精選優惠",
       "分類": "居家",
       "商品名稱": "Curble 護脊美學椅 38.0公分 X 31.5公分 X 31.6公分 黑色",
       "現價": "875",
       "原價": "1099",
       "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h51/h76/308411625340958.jpg",
       "商品連結": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Throw-Pillows-Cushions/Curble-Posture-Corrector-Chair-Wider-380-cm-X-315-cm-X-316-cm-Black/p/8517418"
-    },
-    {
-      "品牌": "Costco 台灣",
-      "來源": "Costco 每日精選優惠",
-      "分類": "食品",
-      "商品名稱": "Jack Link's 煙燻原味牛肉乾 310公克",
-      "現價": "389",
-      "原價": "479",
-      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h0e/h75/34958969438238.jpg",
-      "商品連結": "https://www.costco.com.tw/Food-Dining/Snacks/Nuts-Jerky/Jack-Links-Original-Beef-Jerky-310-g/p/126791"
     },
     {
       "品牌": "Costco 台灣",
@@ -77,16 +67,6 @@
       "品牌": "Costco 台灣",
       "來源": "Costco 每日精選優惠",
       "分類": "家電",
-      "商品名稱": "伊萊克斯 11公斤/7公斤 極淨呵護系列 Ultimate Care 500 洗脫烘衣機 EWW1123P5WC",
-      "現價": "18999",
-      "原價": "24999",
-      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/hd9/ha4/332442479001630.jpg",
-      "商品連結": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/Washer-Size-10-15-kg/Electrolux-11-kg-7-kg-Ultimate-Care-500-Washer-Dryer-EWW1123P5WC/p/151339"
-    },
-    {
-      "品牌": "Costco 台灣",
-      "來源": "Costco 每日精選優惠",
-      "分類": "家電",
       "商品名稱": "Samsung 65吋 Mini LED 4K AI 量子智慧顯示器 UA65M70HAXXZW",
       "現價": "19999",
       "原價": "25899",
@@ -106,12 +86,12 @@
     {
       "品牌": "Costco 台灣",
       "來源": "Costco 每日精選優惠",
-      "分類": "服飾",
-      "商品名稱": "Brush Finch 女長袖羊絨Polo衫",
-      "現價": "989",
-      "原價": "1239",
-      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h89/hd5/492430282555422.jpg",
-      "商品連結": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Tops/Brush-Finch-Ladies-Long-Sleeve-Cashmere-Polo-Shirt/p/8527265"
+      "分類": "食品",
+      "商品名稱": "樂益活 男仕膠原蛋白凍 冷萃咖啡口味 40條",
+      "現價": "799",
+      "原價": "999",
+      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/hff/hb2/116024905170974.jpg",
+      "商品連結": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/MeridLife-Advanced-Formula-Collagen-For-Men-Cold-Brew-Coffee-Flavor-40-Pack/p/199501"
     },
     {
       "品牌": "Costco 台灣",
@@ -136,12 +116,22 @@
     {
       "品牌": "Costco 台灣",
       "來源": "Costco 每日精選優惠",
-      "分類": "食品",
-      "商品名稱": "樂益活 男仕膠原蛋白凍 冷萃咖啡口味 40條",
-      "現價": "799",
-      "原價": "999",
-      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/hff/hb2/116024905170974.jpg",
-      "商品連結": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/MeridLife-Advanced-Formula-Collagen-For-Men-Cold-Brew-Coffee-Flavor-40-Pack/p/199501"
+      "分類": "服飾",
+      "商品名稱": "Brush Finch 女長袖羊絨Polo衫",
+      "現價": "989",
+      "原價": "1239",
+      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h89/hd5/492430282555422.jpg",
+      "商品連結": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Tops/Brush-Finch-Ladies-Long-Sleeve-Cashmere-Polo-Shirt/p/8527265"
+    },
+    {
+      "品牌": "Costco 台灣",
+      "來源": "Costco 每日精選優惠",
+      "分類": "家電",
+      "商品名稱": "Looploop MFi 認證磁吸式 Lightning 充電傳輸線 USB A + USB C 2入組",
+      "現價": "579",
+      "原價": "779",
+      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/hd6/hb0/273677993934878.jpg",
+      "商品連結": "https://www.costco.com.tw/Digital-Mobile/Mobile-Tablets/Mobile-Tablets-Accessories/Looploop-MFi-Magnetic-Lightning-Cable-Combo-USB-A-USB-C-2-Pack/p/146915"
     },
     {
       "品牌": "Costco 台灣",
@@ -156,12 +146,12 @@
     {
       "品牌": "Costco 台灣",
       "來源": "Costco 每日精選優惠",
-      "分類": "居家",
-      "商品名稱": "Ted Baker 真絲印花床包4件組 152公分 X 190公分",
-      "現價": "9659",
-      "原價": "19659",
-      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h8a/hb6/491697864081438.jpg",
-      "商品連結": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Sheets-Pillowcases/Ted-Baker-Silk-Printed-Duvet-4-Piece-Set-152-cm-X-190-cm/p/161326"
+      "分類": "寵物",
+      "商品名稱": "Cat's Best 凱優黑標凝結木屑砂 強效除臭 2.5公斤 X 4入",
+      "現價": "709",
+      "原價": "879",
+      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h00/h89/67579112652830.jpg",
+      "商品連結": "https://www.costco.com.tw/c/Cats-Best-Sensitive-Clumping-Cat-Litter-25-kg-X-4-Count/p/130494"
     },
     {
       "品牌": "Costco 台灣",
@@ -176,12 +166,32 @@
     {
       "品牌": "Costco 台灣",
       "來源": "Costco 每日精選優惠",
-      "分類": "家電",
-      "商品名稱": "Looploop MFi 認證磁吸式 Lightning 充電傳輸線 USB A + USB C 2入組",
-      "現價": "579",
-      "原價": "779",
-      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/hd6/hb0/273677993934878.jpg",
-      "商品連結": "https://www.costco.com.tw/Digital-Mobile/Mobile-Tablets/Mobile-Tablets-Accessories/Looploop-MFi-Magnetic-Lightning-Cable-Combo-USB-A-USB-C-2-Pack/p/146915"
+      "分類": "服飾",
+      "商品名稱": "Puma 男慢跑鞋",
+      "現價": "1289",
+      "原價": "1629",
+      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h14/hca/524432102981662.jpg",
+      "商品連結": "https://www.costco.com.tw/Clothing-Accessories/Shoes/Mens-Shoes/Puma-Mens-Running-Shoe/p/2006970"
+    },
+    {
+      "品牌": "Costco 台灣",
+      "來源": "Costco 每日精選優惠",
+      "分類": "居家",
+      "商品名稱": "Ted Baker 真絲印花床包4件組 152公分 X 190公分",
+      "現價": "9659",
+      "原價": "19659",
+      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h8a/hb6/491697864081438.jpg",
+      "商品連結": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Sheets-Pillowcases/Ted-Baker-Silk-Printed-Duvet-4-Piece-Set-152-cm-X-190-cm/p/161326"
+    },
+    {
+      "品牌": "Costco 台灣",
+      "來源": "Costco 每日精選優惠",
+      "分類": "其他",
+      "商品名稱": "THE AROMATHERAPY CO. SMITH & CO. 室內香氛擴香 200毫升 紅玫瑰與黑莓",
+      "現價": "399",
+      "原價": "499",
+      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h5f/h36/487711091425310.jpg",
+      "商品連結": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Scented-Candles-Diffusers/THE-AROMATHERAPY-CO-SMITH-CO-Reed-Diffuser-200-ml-Blush-Rose-Blackberry/p/162590"
     },
     {
       "品牌": "Costco 台灣",
@@ -197,11 +207,21 @@
       "品牌": "Costco 台灣",
       "來源": "Costco 每日精選優惠",
       "分類": "服飾",
-      "商品名稱": "Palladium 女橘標防水鯊齒鞋",
-      "現價": "2259",
-      "原價": "2859",
-      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h5b/h67/422090923868190.jpg",
-      "商品連結": "https://www.costco.com.tw/Clothing-Accessories/Shoes/Womens-Shoes/Palladium-Ladies-Vibram-Traction-Lug-Shoe/p/156947"
+      "商品名稱": "Reebok 男慢跑鞋",
+      "現價": "1089",
+      "原價": "1369",
+      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h9d/he3/520917119729694.jpg",
+      "商品連結": "https://www.costco.com.tw/Clothing-Accessories/Shoes/Mens-Shoes/Reebok-Mens-Running-Shoes/p/2037432"
+    },
+    {
+      "品牌": "Costco 台灣",
+      "來源": "Costco 每日精選優惠",
+      "分類": "其他",
+      "商品名稱": "SKIN1004 馬達加斯加積雪草舒緩面霜 100毫升 X 2入",
+      "現價": "719",
+      "原價": "899",
+      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h26/h8f/469716812464158.jpg",
+      "商品連結": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Skin-Care/SKIN1004-Centella-Cream-100-ml-X-2-Pack/p/685704"
     },
     {
       "品牌": "Costco 台灣",
@@ -227,11 +247,31 @@
       "品牌": "Costco 台灣",
       "來源": "Costco 每日精選優惠",
       "分類": "其他",
-      "商品名稱": "TCL 75吋 A400M 高階QD-Mini LED量子智能連網液晶顯示器 不含視訊盒 75A400M",
-      "現價": "31999",
-      "原價": "39999",
-      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h19/h72/492247701225502.jpg",
-      "商品連結": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/70-79-TVs/TCL-75-inch-Premium-QD-Mini-LED-Smart-Monitor-without-Tuner-Box-75A400M/p/161725"
+      "商品名稱": "Puma 兒童中筒襪 10入組",
+      "現價": "359",
+      "原價": "449",
+      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/hcf/hc5/438876255617054.jpg",
+      "商品連結": "https://www.costco.com.tw/Clothing-Accessories/Kids-Clothing/Kids-Socks-Underwear/Puma-Kids-Crew-Socks-10-Pack-Set/p/1848606"
+    },
+    {
+      "品牌": "Costco 台灣",
+      "來源": "Costco 每日精選優惠",
+      "分類": "居家",
+      "商品名稱": "K&H 寵物架高涼床 76.2公分 X 106.6公分",
+      "現價": "605",
+      "原價": "739",
+      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/hea/h94/490098165743646.jpg",
+      "商品連結": "https://www.costco.com.tw/Household-Baby-Toys/Pet-Supplies/Pet-Toys-Accessories/KH-Pet-Cot-30-inch-X-42-inch/p/937520"
+    },
+    {
+      "品牌": "Costco 台灣",
+      "來源": "Costco 每日精選優惠",
+      "分類": "服飾",
+      "商品名稱": "Scotch & Soda 男刷毛長袖上衣",
+      "現價": "485",
+      "原價": "615",
+      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/hcc/h07/490098052333598.jpg",
+      "商品連結": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Tops/Scotch-Soda-Mens-Long-Sleeve-Fleece-Sweatshirt/p/1996450"
     },
     {
       "品牌": "Costco 台灣",
@@ -247,31 +287,11 @@
       "品牌": "Costco 台灣",
       "來源": "Costco 每日精選優惠",
       "分類": "其他",
-      "商品名稱": "SKIN1004 馬達加斯加積雪草舒緩面霜 100毫升 X 2入",
-      "現價": "719",
-      "原價": "899",
-      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h26/h8f/469716812464158.jpg",
-      "商品連結": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Skin-Care/SKIN1004-Centella-Cream-100-ml-X-2-Pack/p/685704"
-    },
-    {
-      "品牌": "Costco 台灣",
-      "來源": "Costco 每日精選優惠",
-      "分類": "服飾",
-      "商品名稱": "Reebok 男慢跑鞋",
-      "現價": "1089",
-      "原價": "1369",
-      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h9d/he3/520917119729694.jpg",
-      "商品連結": "https://www.costco.com.tw/Clothing-Accessories/Shoes/Mens-Shoes/Reebok-Mens-Running-Shoes/p/2037432"
-    },
-    {
-      "品牌": "Costco 台灣",
-      "來源": "Costco 每日精選優惠",
-      "分類": "服飾",
-      "商品名稱": "Scotch & Soda 男刷毛長袖上衣",
-      "現價": "485",
-      "原價": "615",
-      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/hcc/h07/490098052333598.jpg",
-      "商品連結": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Tops/Scotch-Soda-Mens-Long-Sleeve-Fleece-Sweatshirt/p/1996450"
+      "商品名稱": "TCL 75吋 A400M 高階QD-Mini LED量子智能連網液晶顯示器 不含視訊盒 75A400M",
+      "現價": "31999",
+      "原價": "39999",
+      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h19/h72/492247701225502.jpg",
+      "商品連結": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/70-79-TVs/TCL-75-inch-Premium-QD-Mini-LED-Smart-Monitor-without-Tuner-Box-75A400M/p/161725"
     },
     {
       "品牌": "Costco 台灣",
@@ -286,22 +306,52 @@
     {
       "品牌": "Costco 台灣",
       "來源": "Costco 每日精選優惠",
-      "分類": "其他",
-      "商品名稱": "THE AROMATHERAPY CO. SMITH & CO. 室內香氛擴香 200毫升 紅玫瑰與黑莓",
-      "現價": "399",
-      "原價": "499",
-      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h5f/h36/487711091425310.jpg",
-      "商品連結": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Scented-Candles-Diffusers/THE-AROMATHERAPY-CO-SMITH-CO-Reed-Diffuser-200-ml-Blush-Rose-Blackberry/p/162590"
+      "分類": "服飾",
+      "商品名稱": "Palladium 女橘標防水鯊齒鞋",
+      "現價": "2259",
+      "原價": "2859",
+      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h5b/h67/422090923868190.jpg",
+      "商品連結": "https://www.costco.com.tw/Clothing-Accessories/Shoes/Womens-Shoes/Palladium-Ladies-Vibram-Traction-Lug-Shoe/p/156947"
+    },
+    {
+      "品牌": "Costco 台灣",
+      "來源": "Costco 每日精選優惠",
+      "分類": "服飾",
+      "商品名稱": "Calvin Klein 女內褲三入組 M",
+      "現價": "619",
+      "原價": "779",
+      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h47/hbf/449275532410910.jpg",
+      "商品連結": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Socks-Intimates/Calvin-Klein-Ladies-Hipster-3-Count-Set-M/p/778302"
+    },
+    {
+      "品牌": "Costco 台灣",
+      "來源": "Costco 每日精選優惠",
+      "分類": "服飾",
+      "商品名稱": "32 Degrees 女絎縫連帽外套",
+      "現價": "749",
+      "原價": "949",
+      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h2f/h81/508719913762846.jpg",
+      "商品連結": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Coats-Jackets/32-Degrees-Ladies-Quilted-Hooded-Jacket/p/2010460"
     },
     {
       "品牌": "Costco 台灣",
       "來源": "Costco 每日精選優惠",
       "分類": "其他",
-      "商品名稱": "Puma 兒童中筒襪 10入組",
-      "現價": "359",
-      "原價": "449",
-      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/hcf/hc5/438876255617054.jpg",
-      "商品連結": "https://www.costco.com.tw/Clothing-Accessories/Kids-Clothing/Kids-Socks-Underwear/Puma-Kids-Crew-Socks-10-Pack-Set/p/1848606"
+      "商品名稱": "順天本草 漢方特調系列 龜苓飲 200毫升 X 24入",
+      "現價": "755",
+      "原價": "945",
+      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h12/ha2/255087833972766.jpg",
+      "商品連結": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Sun-Ten-Natureceutica-Herbaldrink-Guiling-Drink-200-ml-X-24-Count/p/146493"
+    },
+    {
+      "品牌": "Costco 台灣",
+      "來源": "Costco 每日精選優惠",
+      "分類": "其他",
+      "商品名稱": "KitchenAid 不鏽鋼刀具含刀座 6件組",
+      "現價": "1119",
+      "原價": "1399",
+      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/haf/h22/431395481583646.jpg",
+      "商品連結": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Cooking-Accessories/KitchenAid-Stainless-Steel-Cutlery-with-Knife-Holder-6-Piece-Set/p/1901804"
     },
     {
       "品牌": "Costco 台灣",
@@ -317,11 +367,11 @@
       "品牌": "Costco 台灣",
       "來源": "Costco 每日精選優惠",
       "分類": "服飾",
-      "商品名稱": "32 Degrees 女絎縫連帽外套",
-      "現價": "749",
-      "原價": "949",
-      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h2f/h81/508719913762846.jpg",
-      "商品連結": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Coats-Jackets/32-Degrees-Ladies-Quilted-Hooded-Jacket/p/2010460"
+      "商品名稱": "Calvin Klein 女內褲三入組 L",
+      "現價": "619",
+      "原價": "779",
+      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h18/hfa/449275542536222.jpg",
+      "商品連結": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Socks-Intimates/Calvin-Klein-Ladies-Hipster-3-Count-Set-L/p/778303"
     },
     {
       "品牌": "Costco 台灣",
@@ -346,82 +396,22 @@
     {
       "品牌": "Costco 台灣",
       "來源": "Costco 每日精選優惠",
+      "分類": "其他",
+      "商品名稱": "順天本草 漢方特調系列 好眠飲 200毫升 X 24入",
+      "現價": "755",
+      "原價": "945",
+      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h71/hcf/272954923712542.jpg",
+      "商品連結": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Sun-Ten-Natureceutica-Herbaldrink-Good-Night-Drink-200-ml-X-24-Count/p/146490"
+    },
+    {
+      "品牌": "Costco 台灣",
+      "來源": "Costco 每日精選優惠",
       "分類": "居家",
       "商品名稱": "新視紀 矯正鏡片(未滅菌) 175度 LIAM 抗藍光",
       "現價": "469",
       "原價": "589",
       "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h73/hf2/378821903646750.jpg",
       "商品連結": "https://www.costco.com.tw/Clothing-Accessories/Sunglasses-Eyeglasses/Reading-Glasses/Design-Optics-Corrective-Spectacle-Lens-Non-Sterile-175-LIAM-Anti-Blue-Light/p/146751"
-    },
-    {
-      "品牌": "Costco 台灣",
-      "來源": "Costco 每日精選優惠",
-      "分類": "服飾",
-      "商品名稱": "Calvin Klein 女內褲三入組 M",
-      "現價": "619",
-      "原價": "779",
-      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h47/hbf/449275532410910.jpg",
-      "商品連結": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Socks-Intimates/Calvin-Klein-Ladies-Hipster-3-Count-Set-M/p/778302"
-    },
-    {
-      "品牌": "Costco 台灣",
-      "來源": "Costco 每日精選優惠",
-      "分類": "其他",
-      "商品名稱": "KitchenAid 不鏽鋼刀具含刀座 6件組",
-      "現價": "1119",
-      "原價": "1399",
-      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/haf/h22/431395481583646.jpg",
-      "商品連結": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Cooking-Accessories/KitchenAid-Stainless-Steel-Cutlery-with-Knife-Holder-6-Piece-Set/p/1901804"
-    },
-    {
-      "品牌": "Costco 台灣",
-      "來源": "Costco 每日精選優惠",
-      "分類": "其他",
-      "商品名稱": "Vornado 渦流空氣循環扇 STRATA 8 OMNI-TW",
-      "現價": "1969",
-      "原價": "2769",
-      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/hcb/h73/466198953852958.jpg",
-      "商品連結": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/Vornado-Compact-Tower-Fan-STRATA-8-OMNI-TW/p/157119"
-    },
-    {
-      "品牌": "Costco 台灣",
-      "來源": "Costco 每日精選優惠",
-      "分類": "服飾",
-      "商品名稱": "Nautica 女長袖睡衣套組",
-      "現價": "995",
-      "原價": "1245",
-      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/ha2/h58/487711206834206.jpg",
-      "商品連結": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Pajamas/Nautica-Ladies-Long-Sleeve-Pajamas-Set/p/1956764"
-    },
-    {
-      "品牌": "Costco 台灣",
-      "來源": "Costco 每日精選優惠",
-      "分類": "其他",
-      "商品名稱": "順天本草 漢方特調系列 龜苓飲 200毫升 X 24入",
-      "現價": "755",
-      "原價": "945",
-      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h12/ha2/255087833972766.jpg",
-      "商品連結": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Sun-Ten-Natureceutica-Herbaldrink-Guiling-Drink-200-ml-X-24-Count/p/146493"
-    },
-    {
-      "品牌": "Costco 台灣",
-      "來源": "Costco 每日精選優惠",
-      "分類": "服飾",
-      "商品名稱": "Calvin Klein 女內褲三入組 L",
-      "現價": "619",
-      "原價": "779",
-      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h18/hfa/449275542536222.jpg",
-      "商品連結": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Socks-Intimates/Calvin-Klein-Ladies-Hipster-3-Count-Set-L/p/778303"
-    },
-    {
-      "品牌": "Costco 台灣",
-      "來源": "Costco 每日精選優惠",
-      "分類": "服飾",
-      "商品名稱": "Lucky Brand 女睡衣 3件組",
-      "現價": "629",
-      "原價": "789",
-      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/ha8/h77/487711209324574.jpg",
-      "商品連結": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Pajamas/Lucky-Brand-Ladies-Sleepwear-3-Piece-Set/p/1961564"
     },
     {
       "品牌": "Costco 台灣",
@@ -437,31 +427,51 @@
       "品牌": "Costco 台灣",
       "來源": "Costco 每日精選優惠",
       "分類": "服飾",
-      "商品名稱": "Banana Republic 女休閒長褲",
-      "現價": "",
-      "原價": "",
-      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h80/hd5/502597259919390.jpg",
-      "商品連結": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Bottoms-Dresses/Banana-Republic-Ladies-Ponte-Pants/p/2010239"
+      "商品名稱": "Nautica 女長袖睡衣套組",
+      "現價": "995",
+      "原價": "1245",
+      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/ha2/h58/487711206834206.jpg",
+      "商品連結": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Pajamas/Nautica-Ladies-Long-Sleeve-Pajamas-Set/p/1956764"
     },
     {
       "品牌": "Costco 台灣",
       "來源": "Costco 每日精選優惠",
-      "分類": "汽車",
-      "商品名稱": "PIAA 車用遮陽傘 尺寸 M/L",
-      "現價": "395",
-      "原價": "495",
-      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h0b/h4f/454001600102430.jpg",
-      "商品連結": "https://www.costco.com.tw/Sports-Lifestyle/Automotive/Automotive/PIAA-Umbrella-Sunshade-Size-ML/p/158979"
+      "分類": "其他",
+      "商品名稱": "順天本草 櫻桃四物飲 100毫升 X 42入",
+      "現價": "1339",
+      "原價": "1679",
+      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h58/h34/344500503150622.jpg",
+      "商品連結": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Siwu-Essence-with-Cherry-100-ml-X-42-Count/p/152052"
     },
     {
       "品牌": "Costco 台灣",
       "來源": "Costco 每日精選優惠",
       "分類": "服飾",
-      "商品名稱": "Tommy Hilfiger 女短版仿羊毛外套",
-      "現價": "2039",
-      "原價": "2549",
-      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/hb1/h45/523569924800542.jpg",
-      "商品連結": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Coats-Jackets/Tommy-Hilfiger-Ladies-Cropped-Faux-Wool-Jacket/p/2010451"
+      "商品名稱": "Callaway 男長袖Polo衫",
+      "現價": "",
+      "原價": "",
+      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/hb4/hfd/520192213811230.jpg",
+      "商品連結": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Tops/Callaway-Mens-Long-Sleeve-Polo-Shirt/p/1846572"
+    },
+    {
+      "品牌": "Costco 台灣",
+      "來源": "Costco 每日精選優惠",
+      "分類": "其他",
+      "商品名稱": "Vornado 渦流空氣循環扇 STRATA 8 OMNI-TW",
+      "現價": "1969",
+      "原價": "2769",
+      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/hcb/h73/466198953852958.jpg",
+      "商品連結": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/Vornado-Compact-Tower-Fan-STRATA-8-OMNI-TW/p/157119"
+    },
+    {
+      "品牌": "Costco 台灣",
+      "來源": "Costco 降價商品",
+      "分類": "其他",
+      "商品名稱": "舒特膚長效潤膚霜 550公克",
+      "現價": "499",
+      "原價": "",
+      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h15/h51/171156051525662.jpg",
+      "商品連結": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Sun-Care/Cetaphil-Moisturising-Cream-550-g/p/137177"
     },
     {
       "品牌": "Costco 台灣",
@@ -492,16 +502,6 @@
       "原價": "",
       "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h20/h39/157819005534238.jpg",
       "商品連結": "https://www.costco.com.tw/Furniture-Kitchen/Storage-Organization/Shelving/Gorilla-Rack-5-Tier-Industrial-Rack/p/1600209"
-    },
-    {
-      "品牌": "Costco 台灣",
-      "來源": "Costco 降價商品",
-      "分類": "其他",
-      "商品名稱": "舒特膚長效潤膚霜 550公克",
-      "現價": "499",
-      "原價": "",
-      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h15/h51/171156051525662.jpg",
-      "商品連結": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Sun-Care/Cetaphil-Moisturising-Cream-550-g/p/137177"
     },
     {
       "品牌": "Costco 台灣",
