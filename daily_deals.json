@@ -1,7 +1,7 @@
 {
   "brand": "UNIQLO 台灣女性特價",
-  "scraped_at": "2026-12-05 16:49:46",
-  "total": 215,
+  "scraped_at": "2026-12-06 01:29:45",
+  "total": 212,
   "products": [
     {
       "分類": "外套",
@@ -1029,14 +1029,6 @@
     },
     {
       "分類": "褲子",
-      "商品名稱": "寬褲",
-      "現價": "390",
-      "原價": "990",
-      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000053527/main/first/561/1.jpg",
-      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000053527"
-    },
-    {
-      "分類": "褲子",
       "商品名稱": "燈芯絨寬褲",
       "現價": "590",
       "原價": "1490",
@@ -1178,14 +1170,6 @@
       "原價": "790",
       "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000055589/main/first/561/1.jpg",
       "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055589"
-    },
-    {
-      "分類": "褲子",
-      "商品名稱": "棉質舒適九分褲",
-      "現價": "390",
-      "原價": "790",
-      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000055274/main/first/561/1.jpg",
-      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055274"
     },
     {
       "分類": "褲子",
@@ -1426,14 +1410,6 @@
       "原價": "990",
       "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000053824/main/first/561/1.jpg",
       "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000053824"
-    },
-    {
-      "分類": "裙子",
-      "商品名稱": "雪紡百褶中長裙",
-      "現價": "390",
-      "原價": "990",
-      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000054746/main/first/561/1.jpg",
-      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054746"
     },
     {
       "分類": "裙子",
