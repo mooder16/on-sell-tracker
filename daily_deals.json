@@ -1,7 +1,7 @@
 {
   "brand": "UNIQLO 台灣女性特價",
-  "scraped_at": "2026-12-06 22:38:10",
-  "total": 214,
+  "scraped_at": "2026-12-07 06:20:59",
+  "total": 213,
   "products": [
     {
       "分類": "外套",
@@ -1573,14 +1573,6 @@
     },
     {
       "分類": "其他",
-      "商品名稱": "棉質休閒服組(長袖)(花朵)",
-      "現價": "990",
-      "原價": "1290",
-      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000054793/main/first/561/1.jpg",
-      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054793"
-    },
-    {
-      "分類": "其他",
       "商品名稱": "工裝後背包",
       "現價": "790",
       "原價": "1290",
@@ -1602,14 +1594,6 @@
       "原價": "1490",
       "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000054662/main/first/561/1.jpg",
       "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054662"
-    },
-    {
-      "分類": "其他",
-      "商品名稱": "柔軟抽繩肩背包",
-      "現價": "790",
-      "原價": "990",
-      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000055137/main/first/561/1.jpg",
-      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055137"
     },
     {
       "分類": "其他",
@@ -1658,6 +1642,14 @@
       "原價": "990",
       "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000055290/main/first/561/1.jpg",
       "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055290"
+    },
+    {
+      "分類": "其他",
+      "商品名稱": "威靈頓太陽眼鏡",
+      "現價": "190",
+      "原價": "590",
+      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000053261/main/first/561/1.jpg",
+      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000053261"
     },
     {
       "分類": "其他",
