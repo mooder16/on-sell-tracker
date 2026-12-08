@@ -1,6 +1,6 @@
 {
   "brand": "Costco 台灣",
-  "scraped_at": "2026-12-08 09:55:54",
+  "scraped_at": "2026-12-08 23:09:24",
   "total": 55,
   "products": [
     {
@@ -56,22 +56,22 @@
     {
       "品牌": "Costco 台灣",
       "來源": "Costco 每日精選優惠",
-      "分類": "其他",
-      "商品名稱": "威德 馬卡精力飲 30毫升 X 24包",
-      "現價": "719",
-      "原價": "899",
-      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/hc2/h64/153754041548830.jpg",
-      "商品連結": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/WEIDER-Maca-Power-Drink-30-ml-X-24-Pack/p/218676"
-    },
-    {
-      "品牌": "Costco 台灣",
-      "來源": "Costco 每日精選優惠",
       "分類": "食品",
       "商品名稱": "Binggrae 香草牛奶 保久調味乳 200毫升 X 24入",
       "現價": "539",
       "原價": "679",
       "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/hf2/he4/448868562534430.jpg",
       "商品連結": "https://www.costco.com.tw/Food-Dining/Drinks/Beverages-Juice/Binggrae-Vanilla-Flavored-Milk-Drink-200-ml-X-24-Pack/p/298726"
+    },
+    {
+      "品牌": "Costco 台灣",
+      "來源": "Costco 每日精選優惠",
+      "分類": "其他",
+      "商品名稱": "威德 馬卡精力飲 30毫升 X 24包",
+      "現價": "719",
+      "原價": "899",
+      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/hc2/h64/153754041548830.jpg",
+      "商品連結": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/WEIDER-Maca-Power-Drink-30-ml-X-24-Pack/p/218676"
     },
     {
       "品牌": "Costco 台灣",
@@ -106,16 +106,6 @@
     {
       "品牌": "Costco 台灣",
       "來源": "Costco 每日精選優惠",
-      "分類": "寵物",
-      "商品名稱": "高樂氏 寵物尿液去漬噴霧 709毫升 X 3入",
-      "現價": "299",
-      "原價": "379",
-      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/hed/hd0/485751156015134.jpg",
-      "商品連結": "https://www.costco.com.tw/Household-Baby-Toys/Household-Essentials/Cleaning-Supplies/Clorox-Pet-Urine-Remover-709-ml-X-3-Count/p/161792"
-    },
-    {
-      "品牌": "Costco 台灣",
-      "來源": "Costco 每日精選優惠",
       "分類": "其他",
       "商品名稱": "橘子工坊 多功能小蘇打粉 4公斤",
       "現價": "239",
@@ -142,6 +132,56 @@
       "原價": "879",
       "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h00/h89/67579112652830.jpg",
       "商品連結": "https://www.costco.com.tw/c/Cats-Best-Sensitive-Clumping-Cat-Litter-25-kg-X-4-Count/p/130494"
+    },
+    {
+      "品牌": "Costco 台灣",
+      "來源": "Costco 每日精選優惠",
+      "分類": "寵物",
+      "商品名稱": "高樂氏 寵物尿液去漬噴霧 709毫升 X 3入",
+      "現價": "299",
+      "原價": "379",
+      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/hed/hd0/485751156015134.jpg",
+      "商品連結": "https://www.costco.com.tw/Household-Baby-Toys/Household-Essentials/Cleaning-Supplies/Clorox-Pet-Urine-Remover-709-ml-X-3-Count/p/161792"
+    },
+    {
+      "品牌": "Costco 台灣",
+      "來源": "Costco 每日精選優惠",
+      "分類": "食品",
+      "商品名稱": "義美 香醇巧克力捲餅 702公克",
+      "現價": "274",
+      "原價": "339",
+      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h1c/hdf/418236889628702.jpg",
+      "商品連結": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/I-Mei-Choco-Roll-702-g/p/244182"
+    },
+    {
+      "品牌": "Costco 台灣",
+      "來源": "Costco 每日精選優惠",
+      "分類": "食品",
+      "商品名稱": "New Choice 摩卡咖啡脆捲 1公斤",
+      "現價": "235",
+      "原價": "289",
+      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/hab/h03/79975394115614.webp",
+      "商品連結": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/New-Choice-Crispiroll-Mocha-Flavor-1-kg/p/67643"
+    },
+    {
+      "品牌": "Costco 台灣",
+      "來源": "Costco 每日精選優惠",
+      "分類": "清潔",
+      "商品名稱": "橘子工坊 洗衣槽清潔劑 120公克 X 16入",
+      "現價": "459",
+      "原價": "569",
+      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/hff/h45/296815778037790.jpg",
+      "商品連結": "https://www.costco.com.tw/Household-Baby-Toys/Household-Essentials/Cleaning-Supplies/Orange-House-Washing-Machine-Cleaner-Powder-120-g-X-16-Count/p/131144"
+    },
+    {
+      "品牌": "Costco 台灣",
+      "來源": "Costco 每日精選優惠",
+      "分類": "食品",
+      "商品名稱": "Super X 頂級分離乳清蛋白飲 Plus 奶茶風味 450毫升 X 24入",
+      "現價": "1759",
+      "原價": "2199",
+      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/hdc/h84/103208426635294.jpg",
+      "商品連結": "https://www.costco.com.tw/Health-Beauty/Sports-Performance/Ready-to-Drink-Protein/Super-X-Whey-Protein-Shake-Plus-Milk-Tea-Flavor-450-ml-X-24-Count/p/135520"
     },
     {
       "品牌": "Costco 台灣",
@@ -186,52 +226,12 @@
     {
       "品牌": "Costco 台灣",
       "來源": "Costco 每日精選優惠",
-      "分類": "食品",
-      "商品名稱": "New Choice 摩卡咖啡脆捲 1公斤",
-      "現價": "235",
-      "原價": "289",
-      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/hab/h03/79975394115614.webp",
-      "商品連結": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/New-Choice-Crispiroll-Mocha-Flavor-1-kg/p/67643"
-    },
-    {
-      "品牌": "Costco 台灣",
-      "來源": "Costco 每日精選優惠",
       "分類": "其他",
       "商品名稱": "La Belle 全方位好眠蝶型記憶枕 61公分 X 38公分 X 12公分",
       "現價": "999",
       "原價": "1259",
       "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h37/h2b/522083841245214.jpg",
       "商品連結": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Pillows-Comforters-Blankets/La-Belle-Butterfly-Memory-Foam-Pillow-61-cm-X-38-cm-X-12-cm/p/163509"
-    },
-    {
-      "品牌": "Costco 台灣",
-      "來源": "Costco 每日精選優惠",
-      "分類": "清潔",
-      "商品名稱": "橘子工坊 洗衣槽清潔劑 120公克 X 16入",
-      "現價": "459",
-      "原價": "569",
-      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/hff/h45/296815778037790.jpg",
-      "商品連結": "https://www.costco.com.tw/Household-Baby-Toys/Household-Essentials/Cleaning-Supplies/Orange-House-Washing-Machine-Cleaner-Powder-120-g-X-16-Count/p/131144"
-    },
-    {
-      "品牌": "Costco 台灣",
-      "來源": "Costco 每日精選優惠",
-      "分類": "食品",
-      "商品名稱": "Super X 頂級分離乳清蛋白飲 Plus 奶茶風味 450毫升 X 24入",
-      "現價": "1759",
-      "原價": "2199",
-      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/hdc/h84/103208426635294.jpg",
-      "商品連結": "https://www.costco.com.tw/Health-Beauty/Sports-Performance/Ready-to-Drink-Protein/Super-X-Whey-Protein-Shake-Plus-Milk-Tea-Flavor-450-ml-X-24-Count/p/135520"
-    },
-    {
-      "品牌": "Costco 台灣",
-      "來源": "Costco 每日精選優惠",
-      "分類": "食品",
-      "商品名稱": "義美 香醇巧克力捲餅 702公克",
-      "現價": "274",
-      "原價": "339",
-      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h1c/hdf/418236889628702.jpg",
-      "商品連結": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/I-Mei-Choco-Roll-702-g/p/244182"
     },
     {
       "品牌": "Costco 台灣",
@@ -272,6 +272,16 @@
       "原價": "2889",
       "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h06/h58/26784562053150.jpg",
       "商品連結": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Sheets-Pillowcases/La-Belle-300-Thread-Count-Cotton-Embroidered-Duvet-4-Piece-Set-150-cm-X-186-cm/p/126399-B"
+    },
+    {
+      "品牌": "Costco 台灣",
+      "來源": "Costco 每日精選優惠",
+      "分類": "清潔",
+      "商品名稱": "舒潔 淨99抗菌濕紙巾 15張 X 36入",
+      "現價": "519",
+      "原價": "649",
+      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h84/h12/344500581466142.jpg",
+      "商品連結": "https://www.costco.com.tw/Household-Baby-Toys/Household-Essentials/Toilet-Paper-Paper-Towels/Kleenex-Anti-Bacterial-Wipes-15-Sheet-X-36-Count/p/483935"
     },
     {
       "品牌": "Costco 台灣",
@@ -402,16 +412,6 @@
       "原價": "599",
       "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h53/h16/349175387750430.jpg",
       "商品連結": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Sun-Care/Banana-Boat-Kids-Sensitive-Sunscreen-Lotion-SPF-50-PA-90-ml-X-3-Pack/p/403688"
-    },
-    {
-      "品牌": "Costco 台灣",
-      "來源": "Costco 每日精選優惠",
-      "分類": "清潔",
-      "商品名稱": "舒潔 淨99抗菌濕紙巾 15張 X 36入",
-      "現價": "519",
-      "原價": "649",
-      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h84/h12/344500581466142.jpg",
-      "商品連結": "https://www.costco.com.tw/Household-Baby-Toys/Household-Essentials/Toilet-Paper-Paper-Towels/Kleenex-Anti-Bacterial-Wipes-15-Sheet-X-36-Count/p/483935"
     },
     {
       "品牌": "Costco 台灣",
