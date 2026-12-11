@@ -1,7 +1,7 @@
 {
   "brand": "UNIQLO 台灣女性特價",
-  "scraped_at": "2026-12-10 19:15:12",
-  "total": 227,
+  "scraped_at": "2026-12-11 09:58:52",
+  "total": 234,
   "products": [
     {
       "分類": "外套",
@@ -78,7 +78,7 @@
     {
       "分類": "外套",
       "商品名稱": "短版外套",
-      "現價": "1290",
+      "現價": "990",
       "原價": "1490",
       "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000054204/main/first/561/1.jpg",
       "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054204"
@@ -142,7 +142,7 @@
     {
       "分類": "外套",
       "商品名稱": "牛仔短版外套",
-      "現價": "1290",
+      "現價": "990",
       "原價": "1490",
       "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000054200/main/first/561/1.jpg",
       "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054200"
@@ -238,7 +238,7 @@
     {
       "分類": "外套",
       "商品名稱": "格紋短版外套",
-      "現價": "1290",
+      "現價": "990",
       "原價": "1490",
       "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000054202/main/first/561/1.jpg",
       "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054202"
@@ -573,6 +573,14 @@
     },
     {
       "分類": "上衣",
+      "商品名稱": "牛津寬版襯衫(長袖) 479974",
+      "現價": "390",
+      "原價": "790",
+      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000050828/main/first/561/1.jpg",
+      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000050828"
+    },
+    {
+      "分類": "上衣",
       "商品名稱": "刷毛排釦半開襟上衣(長袖)",
       "現價": "590",
       "原價": "790",
@@ -645,6 +653,14 @@
     },
     {
       "分類": "上衣",
+      "商品名稱": "短版拼色T恤(長袖)",
+      "現價": "290",
+      "原價": "390",
+      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000054667/main/first/561/1.jpg",
+      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054667"
+    },
+    {
+      "分類": "上衣",
       "商品名稱": "CHIIKAWA 印花休閒上衣(長袖)",
       "現價": "590",
       "原價": "790",
@@ -690,6 +706,14 @@
       "原價": "790",
       "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000053214/main/first/561/1.jpg",
       "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000053214"
+    },
+    {
+      "分類": "上衣",
+      "商品名稱": "可機洗針織襯衫(短袖)",
+      "現價": "390",
+      "原價": "990",
+      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000053643/main/first/561/1.jpg",
+      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000053643"
     },
     {
       "分類": "上衣",
@@ -893,14 +917,6 @@
     },
     {
       "分類": "上衣",
-      "商品名稱": "BRATOP挖背背心(條紋)",
-      "現價": "390",
-      "原價": "790",
-      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000053532/main/first/561/1.jpg",
-      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000053532"
-    },
-    {
-      "分類": "上衣",
       "商品名稱": "BRATOP削肩短版背心(撞色)",
       "現價": "590",
       "原價": "790",
@@ -1037,6 +1053,14 @@
     },
     {
       "分類": "褲子",
+      "商品名稱": "繭型褲",
+      "現價": "590",
+      "原價": "1290",
+      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000055318/main/first/561/1.jpg",
+      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055318"
+    },
+    {
+      "分類": "褲子",
       "商品名稱": "特級彈性緊身褲",
       "現價": "590",
       "原價": "790",
@@ -1141,6 +1165,14 @@
     },
     {
       "分類": "褲子",
+      "商品名稱": "燈芯絨繭型褲",
+      "現價": "790",
+      "原價": "1490",
+      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000055053/main/first/561/1.jpg",
+      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055053"
+    },
+    {
+      "分類": "褲子",
       "商品名稱": "SMART寬褲",
       "現價": "490",
       "原價": "790",
@@ -1194,6 +1226,14 @@
       "原價": "990",
       "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000055877/main/first/561/1.jpg",
       "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055877"
+    },
+    {
+      "分類": "褲子",
+      "商品名稱": "特級彈性Active束口褲",
+      "現價": "390",
+      "原價": "990",
+      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000055165/main/first/561/1.jpg",
+      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055165"
     },
     {
       "分類": "褲子",
@@ -1484,6 +1524,14 @@
       "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055234"
     },
     {
+      "分類": "裙子",
+      "商品名稱": "拼接蛋糕裙洋裝(無袖)",
+      "現價": "190",
+      "原價": "990",
+      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000054669/main/first/561/1.jpg",
+      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054669"
+    },
+    {
       "分類": "洋裝",
       "商品名稱": "拼接洋裝(無袖)",
       "現價": "390",
@@ -1682,6 +1730,14 @@
       "原價": "190",
       "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000052861/main/first/561/1.jpg",
       "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000052861"
+    },
+    {
+      "分類": "其他",
+      "商品名稱": "2Way肩背包",
+      "現價": "290",
+      "原價": "590",
+      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000054260/main/first/561/1.jpg",
+      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054260"
     },
     {
       "分類": "其他",
