@@ -1,6 +1,6 @@
 {
   "brand": "Costco 台灣",
-  "scraped_at": "2026-12-12 05:10:21",
+  "scraped_at": "2026-12-12 23:44:04",
   "total": 55,
   "products": [
     {
@@ -57,16 +57,6 @@
       "品牌": "Costco 台灣",
       "來源": "Costco 每日精選優惠",
       "分類": "食品",
-      "商品名稱": "New Choice 摩卡咖啡脆捲 1公斤",
-      "現價": "235",
-      "原價": "289",
-      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/hab/h03/79975394115614.webp",
-      "商品連結": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/New-Choice-Crispiroll-Mocha-Flavor-1-kg/p/67643"
-    },
-    {
-      "品牌": "Costco 台灣",
-      "來源": "Costco 每日精選優惠",
-      "分類": "食品",
       "商品名稱": "哈瑞寶 葡萄風味 Q軟糖 1000公克",
       "現價": "389",
       "原價": "479",
@@ -86,22 +76,22 @@
     {
       "品牌": "Costco 台灣",
       "來源": "Costco 每日精選優惠",
-      "分類": "食品",
-      "商品名稱": "品客 章魚燒風味洋芋片 48公克 X 12入",
-      "現價": "259",
-      "原價": "319",
-      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/ha5/hd5/450045559275550.jpg",
-      "商品連結": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/Pringles-Takoyaki-Flavor-Potato-Chips-48-g-X-12-Pack/p/436011"
-    },
-    {
-      "品牌": "Costco 台灣",
-      "來源": "Costco 每日精選優惠",
       "分類": "其他",
       "商品名稱": "卡廸那 寶咔咔 綜合箱 60公克 X 10包 共600公克",
       "現價": "249",
       "原價": "299",
       "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h94/hd1/490098158174238.jpg",
       "商品連結": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/Cadina-Patata-Potato-Snack-Variety-Pack-60-g-X-10-Pack-600-g/p/886605"
+    },
+    {
+      "品牌": "Costco 台灣",
+      "來源": "Costco 每日精選優惠",
+      "分類": "食品",
+      "商品名稱": "品客 章魚燒風味洋芋片 48公克 X 12入",
+      "現價": "259",
+      "原價": "319",
+      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/ha5/hd5/450045559275550.jpg",
+      "商品連結": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/Pringles-Takoyaki-Flavor-Potato-Chips-48-g-X-12-Pack/p/436011"
     },
     {
       "品牌": "Costco 台灣",
@@ -231,7 +221,7 @@
       "現價": "489",
       "原價": "",
       "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h2c/h06/472591607103518.jpg",
-      "商品連結": "https://www.costco.com.tw/Food-Dining/Drinks/Tea/p/160960"
+      "商品連結": "https://www.costco.com.tw/Food-Dining/Drinks/Tea/Real-Leaf-Four-Season-Spring-Cold-Brew-Tea-450-ml-X-24-Count/p/160960"
     },
     {
       "品牌": "Costco 台灣",
@@ -311,7 +301,7 @@
       "現價": "399",
       "原價": "",
       "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h63/h76/30056564883486.jpg",
-      "商品連結": "https://www.costco.com.tw/p/126581"
+      "商品連結": "https://www.costco.com.tw/Ocean-Spray/Ocean-Spray-100-Cranberry-Juice-250-ml-X-18-Pack/p/126581"
     },
     {
       "品牌": "Costco 台灣",
@@ -446,16 +436,6 @@
     {
       "品牌": "Costco 台灣",
       "來源": "Costco 每日精選優惠",
-      "分類": "美妝保養",
-      "商品名稱": "香蕉船 兒童防曬乳液 SPF 50+ PA++++ 90毫升 X 3入",
-      "現價": "479",
-      "原價": "599",
-      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h53/h16/349175387750430.jpg",
-      "商品連結": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Sun-Care/Banana-Boat-Kids-Sensitive-Sunscreen-Lotion-SPF-50-PA-90-ml-X-3-Pack/p/403688"
-    },
-    {
-      "品牌": "Costco 台灣",
-      "來源": "Costco 每日精選優惠",
       "分類": "居家",
       "商品名稱": "Weatherproof Vintage 女燈芯絨背心",
       "現價": "519",
@@ -485,13 +465,33 @@
     },
     {
       "品牌": "Costco 台灣",
+      "來源": "Costco 每日精選優惠",
+      "分類": "服飾",
+      "商品名稱": "科克蘭 女軟殼連帽外套",
+      "現價": "919",
+      "原價": "1149",
+      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/hdb/h55/505969191518238.jpg",
+      "商品連結": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Coats-Jackets/Kirkland-Signature-Ladies-Softshell-Hooded-Jacket/p/7771775"
+    },
+    {
+      "品牌": "Costco 台灣",
+      "來源": "Costco 每日精選優惠",
+      "分類": "美妝保養",
+      "商品名稱": "KEYTH 香氛護手霜 70毫升 X 3入",
+      "現價": "1059",
+      "原價": "1349",
+      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/he5/h9a/506668780716062.jpg",
+      "商品連結": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Sun-Care/KEYTH-Perfumed-Hand-Cream-70-ml-X-3-Pack/p/160598"
+    },
+    {
+      "品牌": "Costco 台灣",
       "來源": "Costco 降價商品",
       "分類": "其他",
       "商品名稱": "舒特膚長效潤膚霜 550公克",
       "現價": "499",
       "原價": "",
       "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h15/h51/171156051525662.jpg",
-      "商品連結": "https://www.costco.com.tw/p/137177"
+      "商品連結": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Sun-Care/Cetaphil-Moisturising-Cream-550-g/p/137177"
     },
     {
       "品牌": "Costco 台灣",
