@@ -1,6 +1,6 @@
 {
   "brand": "UNIQLO 台灣女性特價",
-  "scraped_at": "2026-12-17 04:44:01",
+  "scraped_at": "2026-12-17 14:53:02",
   "total": 280,
   "products": [
     {
@@ -661,14 +661,6 @@
     },
     {
       "分類": "上衣",
-      "商品名稱": "府綢襯衫(長袖)(標準領/條紋)",
-      "現價": "790",
-      "原價": "990",
-      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000054276/main/first/561/1.jpg",
-      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054276"
-    },
-    {
-      "分類": "上衣",
       "商品名稱": "長版格紋襯衫(長袖)",
       "現價": "590",
       "原價": "990",
@@ -677,19 +669,19 @@
     },
     {
       "分類": "上衣",
+      "商品名稱": "府綢襯衫(長袖)(標準領/條紋)",
+      "現價": "790",
+      "原價": "990",
+      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000054285/main/first/561/1.jpg",
+      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054285"
+    },
+    {
+      "分類": "上衣",
       "商品名稱": "府綢襯衫(長袖)(標準領/條紋) 485653",
       "現價": "790",
       "原價": "990",
       "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000054289/main/first/561/1.jpg",
       "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054289"
-    },
-    {
-      "分類": "上衣",
-      "商品名稱": "牛津寬版襯衫(長袖) 479974",
-      "現價": "390",
-      "原價": "790",
-      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000050828/main/first/561/1.jpg",
-      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000050828"
     },
     {
       "分類": "上衣",
@@ -1005,14 +997,6 @@
     },
     {
       "分類": "上衣",
-      "商品名稱": "可機洗針織BRATOP背心",
-      "現價": "390",
-      "原價": "790",
-      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000054565/main/first/561/1.jpg",
-      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054565"
-    },
-    {
-      "分類": "上衣",
       "商品名稱": "方領短版背心",
       "現價": "190",
       "原價": "290",
@@ -1050,6 +1034,14 @@
       "原價": "790",
       "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000054383/main/first/561/1.jpg",
       "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054383"
+    },
+    {
+      "分類": "上衣",
+      "商品名稱": "BRATOP削肩背心",
+      "現價": "390",
+      "原價": "790",
+      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000053277/main/first/561/1.jpg",
+      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000053277"
     },
     {
       "分類": "上衣",
@@ -1293,6 +1285,14 @@
     },
     {
       "分類": "褲子",
+      "商品名稱": "繭型褲",
+      "現價": "590",
+      "原價": "1290",
+      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000055317/main/first/561/1.jpg",
+      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055317"
+    },
+    {
+      "分類": "褲子",
       "商品名稱": "打褶卡其褲",
       "現價": "790",
       "原價": "1490",
@@ -1509,14 +1509,6 @@
     },
     {
       "分類": "褲子",
-      "商品名稱": "百褶褲裙",
-      "現價": "390",
-      "原價": "790",
-      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000055320/main/first/561/1.jpg",
-      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055320"
-    },
-    {
-      "分類": "褲子",
       "商品名稱": "棉質短褲(牛仔)",
       "現價": "390",
       "原價": "590",
@@ -1676,6 +1668,14 @@
       "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054398"
     },
     {
+      "分類": "裙子",
+      "商品名稱": "拼接蛋糕裙洋裝(無袖)",
+      "現價": "190",
+      "原價": "990",
+      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000054669/main/first/561/1.jpg",
+      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054669"
+    },
+    {
       "分類": "上衣",
       "商品名稱": "雙面針織洋裝(無袖)",
       "現價": "990",
@@ -1706,14 +1706,6 @@
       "原價": "1490",
       "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000055286/main/first/561/1.jpg",
       "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055286"
-    },
-    {
-      "分類": "裙子",
-      "商品名稱": "雪紡百褶中長裙",
-      "現價": "390",
-      "原價": "990",
-      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000054746/main/first/561/1.jpg",
-      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054746"
     },
     {
       "分類": "裙子",
@@ -1980,6 +1972,14 @@
       "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000052861"
     },
     {
+      "分類": "其他",
+      "商品名稱": "棉質休閒服組(長袖)(花朵)",
+      "現價": "790",
+      "原價": "1290",
+      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000054793/main/first/561/1.jpg",
+      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054793"
+    },
+    {
       "分類": "配件",
       "商品名稱": "HEATTECH保暖PADDED手套",
       "現價": "390",
@@ -2208,8 +2208,8 @@
       "商品名稱": "Disney x Formula 1®短版UT印花T恤(短袖)",
       "現價": "290",
       "原價": "490",
-      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000055093/main/first/561/1.jpg",
-      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055093"
+      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000055098/main/first/561/1.jpg",
+      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055098"
     },
     {
       "分類": "上衣",
