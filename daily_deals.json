@@ -1,7 +1,7 @@
 {
   "brand": "UNIQLO 台灣女性特價",
-  "scraped_at": "2026-12-18 17:25:19",
-  "total": 281,
+  "scraped_at": "2026-12-18 23:21:21",
+  "total": 278,
   "products": [
     {
       "分類": "上衣",
@@ -1293,14 +1293,6 @@
     },
     {
       "分類": "褲子",
-      "商品名稱": "繭型卡其褲",
-      "現價": "590",
-      "原價": "1290",
-      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000055132/main/first/561/1.jpg",
-      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055132"
-    },
-    {
-      "分類": "褲子",
       "商品名稱": "打褶卡其褲",
       "現價": "790",
       "原價": "1490",
@@ -1701,14 +1693,6 @@
     },
     {
       "分類": "裙子",
-      "商品名稱": "細肩帶蛋糕裙洋裝",
-      "現價": "390",
-      "原價": "990",
-      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000053962/main/first/561/1.jpg",
-      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000053962"
-    },
-    {
-      "分類": "裙子",
       "商品名稱": "刷毛裙",
       "現價": "790",
       "原價": "990",
@@ -1818,14 +1802,6 @@
       "原價": "190",
       "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000054419/main/first/561/1.jpg",
       "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054419"
-    },
-    {
-      "分類": "配件",
-      "商品名稱": "襪子3雙",
-      "現價": "190",
-      "原價": "290",
-      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000055582/main/first/561/1.jpg",
-      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055582"
     },
     {
       "分類": "上衣",
