@@ -1,8 +1,16 @@
 {
   "brand": "UNIQLO 台灣女性特價",
-  "scraped_at": "2026-12-17 20:18:11",
-  "total": 280,
+  "scraped_at": "2026-12-18 04:00:16",
+  "total": 281,
   "products": [
+    {
+      "分類": "上衣",
+      "商品名稱": "毛絨刷毛短版背心",
+      "現價": "790",
+      "原價": "990",
+      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000055419/main/first/561/1.jpg",
+      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055419"
+    },
     {
       "分類": "上衣",
       "商品名稱": "PUFFTECH 輕暖科技輕薄型背心",
@@ -10,6 +18,14 @@
       "原價": "1290",
       "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000054879/main/first/561/1.jpg",
       "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054879"
+    },
+    {
+      "分類": "外套",
+      "商品名稱": "刷毛外套",
+      "現價": "990",
+      "原價": "1290",
+      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000055420/main/first/561/1.jpg",
+      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055420"
     },
     {
       "分類": "外套",
@@ -845,14 +861,6 @@
     },
     {
       "分類": "上衣",
-      "商品名稱": "可機洗米蘭羅紋針織T恤(短袖)",
-      "現價": "290",
-      "原價": "790",
-      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000054603/main/first/561/1.jpg",
-      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054603"
-    },
-    {
-      "分類": "上衣",
       "商品名稱": "POLO針織衫(短袖)",
       "現價": "390",
       "原價": "790",
@@ -1086,7 +1094,7 @@
     {
       "分類": "褲子",
       "商品名稱": "保暖彈性長褲",
-      "現價": "1290",
+      "現價": "990",
       "原價": "1490",
       "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000055094/main/first/561/1.jpg",
       "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055094"
@@ -1701,6 +1709,14 @@
     },
     {
       "分類": "裙子",
+      "商品名稱": "刷毛裙",
+      "現價": "790",
+      "原價": "990",
+      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000055418/main/first/561/1.jpg",
+      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055418"
+    },
+    {
+      "分類": "裙子",
       "商品名稱": "百褶裙",
       "現價": "790",
       "原價": "1490",
@@ -1970,14 +1986,6 @@
       "原價": "190",
       "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000052861/main/first/561/1.jpg",
       "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000052861"
-    },
-    {
-      "分類": "其他",
-      "商品名稱": "棉質休閒服組(長袖)(花朵)",
-      "現價": "790",
-      "原價": "1290",
-      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000054793/main/first/561/1.jpg",
-      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054793"
     },
     {
       "分類": "配件",
