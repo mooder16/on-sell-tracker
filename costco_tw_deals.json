@@ -1,6 +1,6 @@
 {
   "brand": "Costco 台灣",
-  "scraped_at": "2026-12-18 10:29:03",
+  "scraped_at": "2026-12-18 17:26:44",
   "total": 55,
   "products": [
     {
@@ -22,6 +22,16 @@
       "原價": "719",
       "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h5a/hfa/99114369974302.jpg",
       "商品連結": "https://www.costco.com.tw/Food-Dining/Drinks/Powdered-Drink-Mix-Cereal-Oats/KLIM-New-Zealand-Full-Cream-Milk-Powder-25-kg/p/130352"
+    },
+    {
+      "品牌": "Costco 台灣",
+      "來源": "Costco 每日精選優惠",
+      "分類": "清潔",
+      "商品名稱": "橘子工坊 除臭酵素洗衣精 4公升 X 2入",
+      "現價": "859",
+      "原價": "1099",
+      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/hba/he7/260838176423966.jpg",
+      "商品連結": "https://www.costco.com.tw/Household-Baby-Toys/Household-Essentials/Laundry-Care/Orange-House-Odor-Remover-Enzyme-Laundry-Detergent-4-L-X-2-Count/p/218559"
     },
     {
       "品牌": "Costco 台灣",
@@ -102,6 +112,16 @@
       "原價": "319",
       "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/ha5/hd5/450045559275550.jpg",
       "商品連結": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/Pringles-Takoyaki-Flavor-Potato-Chips-48-g-X-12-Pack/p/436011"
+    },
+    {
+      "品牌": "Costco 台灣",
+      "來源": "Costco 每日精選優惠",
+      "分類": "食品",
+      "商品名稱": "歌舞伎揚 綜合米菓 22公克 X 30入",
+      "現價": "389",
+      "原價": "485",
+      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/hfd/ha2/256217478922270.jpg",
+      "商品連結": "https://www.costco.com.tw/Food-Dining/Snacks/Nuts-Jerky/Kabukiage-Mix-Rice-Crackers-22-g-X-30-Pack/p/117499"
     },
     {
       "品牌": "Costco 台灣",
@@ -268,8 +288,8 @@
       "來源": "Costco 每日精選優惠",
       "分類": "食品",
       "商品名稱": "CJ 冷凍韓式雜菜拌粉絲 295公克 X 4入",
-      "現價": "359",
-      "原價": "439",
+      "現價": "439",
+      "原價": "",
       "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h88/h67/452308877017118.jpg",
       "商品連結": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/CJ-Bibigo-Frozen-Japchae-with-Mushroom-295-g-X-4-Pack/p/132478"
     },
@@ -408,7 +428,7 @@
       "來源": "Costco 每日精選優惠",
       "分類": "其他",
       "商品名稱": "科克蘭 雙面包裝紙 多種款式選擇",
-      "現價": "420",
+      "現價": "419",
       "原價": "599",
       "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h28/hec/524872811773982.jpg",
       "商品連結": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Kirkland-Signature-Double-Sided-Wrapping-Paper-Various-Styles-Available/p/1487739"
@@ -418,7 +438,7 @@
       "來源": "Costco 每日精選優惠",
       "分類": "其他",
       "商品名稱": "聖誕玩偶音樂裝飾 2件組 / 3歲以上",
-      "現價": "334",
+      "現價": "319",
       "原價": "1069",
       "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/hd7/h2f/492247863885854.jpg",
       "商品連結": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Animated-Christmas-Plush-2-Piece-Set-Ages-3-and-up/p/693793"
@@ -462,26 +482,6 @@
       "原價": "649",
       "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/hf4/h20/503697350361118.jpg",
       "商品連結": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Socks-Underwear/Buffalo-Mens-Boxer-Briefs-5-Pack/p/160716"
-    },
-    {
-      "品牌": "Costco 台灣",
-      "來源": "Costco 每日精選優惠",
-      "分類": "其他",
-      "商品名稱": "曼秀雷敦 Acnes 積雪草舒緩修護棉片 70片 X 2入",
-      "現價": "639",
-      "原價": "799",
-      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h61/he0/399196798910494.jpg",
-      "商品連結": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Skin-Care/Mentholatum-Acnes-Calming-Toner-Pad-70-Sheets-X-2-Pack/p/153479"
-    },
-    {
-      "品牌": "Costco 台灣",
-      "來源": "Costco 每日精選優惠",
-      "分類": "食品",
-      "商品名稱": "威德 雙茶花速崩錠 210錠",
-      "現價": "749",
-      "原價": "929",
-      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h4f/h30/15595251892254.jpg",
-      "商品連結": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/WEIDER-Camellia-210-Tablets/p/993600"
     },
     {
       "品牌": "Costco 台灣",
