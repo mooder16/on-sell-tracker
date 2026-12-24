@@ -1,6 +1,6 @@
 {
   "brand": "Costco 台灣",
-  "scraped_at": "2026-12-24 15:27:57",
+  "scraped_at": "2026-12-24 21:02:52",
   "total": 54,
   "products": [
     {
@@ -18,8 +18,8 @@
       "來源": "Costco 每日精選優惠",
       "分類": "食品",
       "商品名稱": "Kewpie 焙煎胡麻醬１公升",
-      "現價": "166",
-      "原價": "225",
+      "現價": "225",
+      "原價": "",
       "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h20/h1a/434799001403422.jpg",
       "商品連結": "https://www.costco.com.tw/Food-Dining/Groceries/Cooking-Oil-Sauces/Kewpie-Roasted-Sesame-Dressing-1-L/p/2536022"
     },
@@ -112,16 +112,6 @@
       "原價": "839",
       "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h42/h90/30680904269854.jpg",
       "商品連結": "https://www.costco.com.tw/Food-Dining/Groceries/Rice-Noodles/Japan-Niigata-Uonuma-Koshihikari-Japan-Rice-5-kg/p/580213"
-    },
-    {
-      "品牌": "Costco 台灣",
-      "來源": "Costco 每日精選優惠",
-      "分類": "食品",
-      "商品名稱": "亞細亞田園 冷凍智利綜合莓果 1.5公斤 X 6包",
-      "現價": "1885",
-      "原價": "2359",
-      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h34/h00/382254199439390.jpg",
-      "商品連結": "https://www.costco.com.tw/Asia-Farm/Asia-Farm-Frozen-Mixed-Berries-15-kg-X-6-Pack/p/1866580"
     },
     {
       "品牌": "Costco 台灣",
@@ -482,6 +472,16 @@
       "原價": "849",
       "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/haa/hd9/316046263975966.jpg",
       "商品連結": "https://www.costco.com.tw/Food-Dining/Drinks/Beverages-Juice/Gerber-Fruit-Pouches-80-g-X-16-Pack/p/149590"
+    },
+    {
+      "品牌": "Costco 台灣",
+      "來源": "Costco 每日精選優惠",
+      "分類": "清潔",
+      "商品名稱": "風倍清 織物除菌消臭噴霧 高效除臭 370毫升 + 補充包 320毫升 X 4入",
+      "現價": "411",
+      "原價": "525",
+      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h51/hbc/505969141383198.jpg",
+      "商品連結": "https://www.costco.com.tw/Household-Baby-Toys/Household-Essentials/Pest-Control-Air-Care/Febreze-Fabric-Refresher-Gold-370-ml-Refill-320-ml-X-4-Count/p/215928"
     },
     {
       "品牌": "Costco 台灣",
