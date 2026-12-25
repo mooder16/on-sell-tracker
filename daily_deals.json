@@ -1,8 +1,16 @@
 {
   "brand": "UNIQLO 台灣女性特價",
-  "scraped_at": "2026-12-24 21:01:25",
-  "total": 282,
+  "scraped_at": "2026-12-25 04:43:52",
+  "total": 280,
   "products": [
+    {
+      "分類": "外套",
+      "商品名稱": "PUFFTECH 輕暖科技連帽外套 478571",
+      "現價": "1690",
+      "原價": "1990",
+      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000055012/main/first/561/1.jpg",
+      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055012"
+    },
     {
       "分類": "上衣",
       "商品名稱": "毛絨刷毛短版背心",
@@ -42,14 +50,6 @@
       "原價": "1290",
       "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000054879/main/first/561/1.jpg",
       "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054879"
-    },
-    {
-      "分類": "外套",
-      "商品名稱": "防風無縫羽絨連帽外套",
-      "現價": "3490",
-      "原價": "3990",
-      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000055068/main/first/561/1.jpg",
-      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055068"
     },
     {
       "分類": "外套",
@@ -210,6 +210,14 @@
       "原價": "1990",
       "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000053257/main/first/561/1.jpg",
       "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000053257"
+    },
+    {
+      "分類": "外套",
+      "商品名稱": "牛角釦大衣",
+      "現價": "2990",
+      "原價": "3990",
+      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000055228/main/first/561/1.jpg",
+      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055228"
     },
     {
       "分類": "外套",
@@ -410,14 +418,6 @@
       "原價": "990",
       "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000055057/main/first/561/1.jpg",
       "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055057"
-    },
-    {
-      "分類": "上衣",
-      "商品名稱": "刷毛喀什米爾寬版V領毛衣(長袖)",
-      "現價": "2990",
-      "原價": "3490",
-      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000055235/main/first/561/1.jpg",
-      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055235"
     },
     {
       "分類": "上衣",
@@ -674,14 +674,6 @@
       "原價": "990",
       "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000054289/main/first/561/1.jpg",
       "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054289"
-    },
-    {
-      "分類": "上衣",
-      "商品名稱": "棉質寬版襯衫(長袖)",
-      "現價": "390",
-      "原價": "790",
-      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000054258/main/first/561/1.jpg",
-      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054258"
     },
     {
       "分類": "上衣",
@@ -1037,14 +1029,6 @@
     },
     {
       "分類": "褲子",
-      "商品名稱": "保暖機能長褲",
-      "現價": "1290",
-      "原價": "1490",
-      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000055029/main/first/561/1.jpg",
-      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055029"
-    },
-    {
-      "分類": "褲子",
       "商品名稱": "保暖毛絨休閒寬褲",
       "現價": "790",
       "原價": "990",
@@ -1386,14 +1370,6 @@
       "原價": "1290",
       "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000052715/main/first/561/1.jpg",
       "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000052715"
-    },
-    {
-      "分類": "褲子",
-      "商品名稱": "氣球褲",
-      "現價": "990",
-      "原價": "1290",
-      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000055229/main/first/561/1.jpg",
-      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055229"
     },
     {
       "分類": "褲子",
@@ -2178,6 +2154,14 @@
       "原價": "590",
       "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000055071/main/first/561/1.jpg",
       "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055071"
+    },
+    {
+      "分類": "其他",
+      "商品名稱": "柔軟舒膚印花披巾",
+      "現價": "390",
+      "原價": "790",
+      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000055034/main/first/561/1.jpg",
+      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055034"
     },
     {
       "分類": "其他",
