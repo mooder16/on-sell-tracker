@@ -1,18 +1,8 @@
 {
   "brand": "Costco 台灣",
-  "scraped_at": "2026-12-27 04:28:35",
-  "total": 54,
+  "scraped_at": "2026-12-27 15:05:58",
+  "total": 53,
   "products": [
-    {
-      "品牌": "Costco 台灣",
-      "來源": "Costco 每日精選優惠",
-      "分類": "其他",
-      "商品名稱": "3M 雙線牙線棒組合包 950支",
-      "現價": "599",
-      "原價": "749",
-      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h9c/h65/386020564402206.jpg",
-      "商品連結": "https://www.costco.com.tw/Health-Beauty/Personal-Care/Oral-Care/3M-Double-line-Disposable-flosser-Combo-Pack-950-Piece/p/327109"
-    },
     {
       "品牌": "Costco 台灣",
       "來源": "Costco 每日精選優惠",
@@ -136,16 +126,6 @@
     {
       "品牌": "Costco 台灣",
       "來源": "Costco 每日精選優惠",
-      "分類": "其他",
-      "商品名稱": "安控 通用洩壓裝置瓦斯罐 MCRV-203 250公克 X 48入",
-      "現價": "1185",
-      "原價": "1395",
-      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/ha6/h3b/191494075318302.jpg",
-      "商品連結": "https://www.costco.com.tw/Sports-Lifestyle/Camping-Outdoors/Camp-Kitchen-Cooking-Gear/CRV-Gas-Can-MCRV-203-250-g-X-48-Count/p/142039"
-    },
-    {
-      "品牌": "Costco 台灣",
-      "來源": "Costco 每日精選優惠",
       "分類": "食品",
       "商品名稱": "健司 辻利抹茶奶茶沖泡飲 22公克 X 30包",
       "現價": "339",
@@ -232,16 +212,6 @@
       "原價": "529",
       "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/ha6/h40/415043976626206.jpg",
       "商品連結": "https://www.costco.com.tw/Food-Dining/Groceries/Baking-Dried-Goods/VONO-Potato-Clam-Chowder-Soup-169-g-X-32-Pack/p/157484"
-    },
-    {
-      "品牌": "Costco 台灣",
-      "來源": "Costco 每日精選優惠",
-      "分類": "清潔",
-      "商品名稱": "日本獅王 趣淨抗菌洗手慕斯花香組 500毫升 1入 + 2公升補充瓶 1入",
-      "現價": "559",
-      "原價": "699",
-      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/hf8/h53/332150673014814.jpg",
-      "商品連結": "https://www.costco.com.tw/Health-Beauty/Personal-Care/Facial-Cleansers-Hand-Washes/LION-KireiKirei-Medicated-Foaming-Hand-Soap-Set-Floral-500-ml-X-1-Pack-2-L-refill-X-1-Pack/p/151738"
     },
     {
       "品牌": "Costco 台灣",
@@ -482,6 +452,26 @@
       "原價": "",
       "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/hde/h24/505689098256414.jpg",
       "商品連結": "https://www.costco.com.tw/Food-Dining/Groceries/Food/A-Core-One-Rice-Gift-Pack-3-kg-X-3-Case/p/108431"
+    },
+    {
+      "品牌": "Costco 台灣",
+      "來源": "Costco 每日精選優惠",
+      "分類": "食品",
+      "商品名稱": "PopCorners 爆米花脆片鹹甜口味 567公克",
+      "現價": "203",
+      "原價": "249",
+      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h39/h40/259146867834910.jpg",
+      "商品連結": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/PopCorners-Sweet-Salty-Kettle-Corn-Style-Flavoured-Popped-Corn-Chips-567-g/p/228888"
+    },
+    {
+      "品牌": "Costco 台灣",
+      "來源": "Costco 每日精選優惠",
+      "分類": "美妝保養",
+      "商品名稱": "Cath Kidston 護手霜 30毫升 X 8入",
+      "現價": "364",
+      "原價": "459",
+      "圖片網址": "https://www.costco.com.tw/medias/sys_master/images/h1c/h67/506669017104414.jpg",
+      "商品連結": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Sun-Care/Cath-Kidston-Hand-Cream-30-ml-X-8-Pack/p/253374"
     },
     {
       "品牌": "Costco 台灣",
