@@ -1,7 +1,7 @@
 {
   "brand": "UNIQLO 台灣女性特價",
-  "scraped_at": "2027-01-01 01:12:18",
-  "total": 255,
+  "scraped_at": "2027-01-01 12:11:29",
+  "total": 250,
   "products": [
     {
       "分類": "外套",
@@ -205,14 +205,6 @@
     },
     {
       "分類": "外套",
-      "商品名稱": "牛角釦大衣",
-      "現價": "2990",
-      "原價": "3990",
-      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000055228/main/first/561/1.jpg",
-      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055228"
-    },
-    {
-      "分類": "外套",
       "商品名稱": "仿皮革短大衣",
       "現價": "1690",
       "原價": "2490",
@@ -332,14 +324,6 @@
       "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054975"
     },
     {
-      "分類": "外套",
-      "商品名稱": "刷毛喀什米爾寬版開襟外套(長袖)",
-      "現價": "2990",
-      "原價": "3990",
-      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000055232/main/first/561/1.jpg",
-      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055232"
-    },
-    {
       "分類": "上衣",
       "商品名稱": "美麗諾圓領毛衣(長袖)",
       "現價": "790",
@@ -426,14 +410,6 @@
       "原價": "990",
       "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000055296/main/first/561/1.jpg",
       "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055296"
-    },
-    {
-      "分類": "上衣",
-      "商品名稱": "3D織法中高領針織衫(長袖)",
-      "現價": "390",
-      "原價": "1290",
-      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000055353/main/first/561/1.jpg",
-      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055353"
     },
     {
       "分類": "上衣",
@@ -1261,6 +1237,14 @@
     },
     {
       "分類": "褲子",
+      "商品名稱": "燈芯絨繭型褲",
+      "現價": "590",
+      "原價": "1490",
+      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000055053/main/first/561/1.jpg",
+      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055053"
+    },
+    {
+      "分類": "褲子",
       "商品名稱": "法蘭絨長褲(格紋)",
       "現價": "490",
       "原價": "790",
@@ -1500,14 +1484,6 @@
       "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055234"
     },
     {
-      "分類": "上衣",
-      "商品名稱": "可機洗羅紋針織洋裝(無袖)",
-      "現價": "390",
-      "原價": "990",
-      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000054398/main/first/561/1.jpg",
-      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054398"
-    },
-    {
       "分類": "洋裝",
       "商品名稱": "拼接洋裝(無袖)",
       "現價": "390",
@@ -1610,14 +1586,6 @@
       "原價": "790",
       "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000053709/main/first/561/1.jpg",
       "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000053709"
-    },
-    {
-      "分類": "其他",
-      "商品名稱": "無鋼圈美型胸罩(裸感舒適)",
-      "現價": "590",
-      "原價": "790",
-      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000055869/main/first/561/1.jpg",
-      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055869"
     },
     {
       "分類": "其他",
@@ -1914,14 +1882,6 @@
       "原價": "1290",
       "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000055236/main/first/561/1.jpg",
       "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055236"
-    },
-    {
-      "分類": "上衣",
-      "商品名稱": "柔軟舒膚針織披巾",
-      "現價": "390",
-      "原價": "790",
-      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000055060/main/first/561/1.jpg",
-      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055060"
     },
     {
       "分類": "配件",
