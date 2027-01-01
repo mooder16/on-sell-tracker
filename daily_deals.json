@@ -1,15 +1,15 @@
 {
   "brand": "UNIQLO 台灣女性特價",
-  "scraped_at": "2026-12-31 19:36:27",
-  "total": 259,
+  "scraped_at": "2027-01-01 01:12:18",
+  "total": 255,
   "products": [
     {
       "分類": "外套",
-      "商品名稱": "PUFFTECH 輕暖科技連帽外套 478571",
-      "現價": "1690",
-      "原價": "1990",
-      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000055012/main/first/561/1.jpg",
-      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055012"
+      "商品名稱": "防風無縫羽絨連帽外套",
+      "現價": "3490",
+      "原價": "3990",
+      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000055068/main/first/561/1.jpg",
+      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055068"
     },
     {
       "分類": "上衣",
@@ -66,14 +66,6 @@
       "原價": "3990",
       "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000055097/main/first/561/1.jpg",
       "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055097"
-    },
-    {
-      "分類": "外套",
-      "商品名稱": "PUFFTECH 輕暖科技外套",
-      "現價": "1490",
-      "原價": "1690",
-      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000054910/main/first/561/1.jpg",
-      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054910"
     },
     {
       "分類": "上衣",
@@ -309,14 +301,6 @@
     },
     {
       "分類": "上衣",
-      "商品名稱": "喀什米爾圓領毛衣(長袖)",
-      "現價": "2490",
-      "原價": "2990",
-      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000054845/main/first/561/1.jpg",
-      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054845"
-    },
-    {
-      "分類": "上衣",
       "商品名稱": "柔軟舒膚圓領針織衫(長袖)",
       "現價": "790",
       "原價": "990",
@@ -394,14 +378,6 @@
       "原價": "990",
       "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000054855/main/first/561/1.jpg",
       "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054855"
-    },
-    {
-      "分類": "上衣",
-      "商品名稱": "喀什米爾高領毛衣(長袖)",
-      "現價": "2490",
-      "原價": "2990",
-      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000054981/main/first/561/1.jpg",
-      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054981"
     },
     {
       "分類": "上衣",
@@ -2010,14 +1986,6 @@
       "原價": "590",
       "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000055071/main/first/561/1.jpg",
       "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055071"
-    },
-    {
-      "分類": "其他",
-      "商品名稱": "柔軟舒膚披巾",
-      "現價": "390",
-      "原價": "790",
-      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000055256/main/first/561/1.jpg",
-      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055256"
     },
     {
       "分類": "其他",
