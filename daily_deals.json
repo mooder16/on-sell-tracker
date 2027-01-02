@@ -1,7 +1,7 @@
 {
   "brand": "UNIQLO 台灣女性特價",
-  "scraped_at": "2027-01-01 21:57:42",
-  "total": 247,
+  "scraped_at": "2027-01-02 04:55:57",
+  "total": 244,
   "products": [
     {
       "分類": "外套",
@@ -42,14 +42,6 @@
       "原價": "1290",
       "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000055420/main/first/561/1.jpg",
       "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055420"
-    },
-    {
-      "分類": "外套",
-      "商品名稱": "毛絨刷毛拼接外套",
-      "現價": "590",
-      "原價": "1290",
-      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000055033/main/first/561/1.jpg",
-      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055033"
     },
     {
       "分類": "上衣",
@@ -381,27 +373,11 @@
     },
     {
       "分類": "上衣",
-      "商品名稱": "小羊毛V領針織衫(長袖)",
-      "現價": "790",
-      "原價": "990",
-      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000055296/main/first/561/1.jpg",
-      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055296"
-    },
-    {
-      "分類": "上衣",
       "商品名稱": "可機洗米蘭羅紋圓領針織衫(長袖) 481722",
       "現價": "790",
       "原價": "990",
       "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000055961/main/first/561/1.jpg",
       "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055961"
-    },
-    {
-      "分類": "上衣",
-      "商品名稱": "3D織法船型領針織衫(長袖)",
-      "現價": "390",
-      "原價": "1290",
-      "圖片網址": "https://www.uniqlo.com/tw/hmall/test/u0000000055354/main/first/561/1.jpg",
-      "商品連結": "https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055354"
     },
     {
       "分類": "外套",
